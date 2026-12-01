@@ -1,0 +1,56 @@
+{
+ "call_id": "OOD-A11",
+ "series_id": "OOD-A11",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "宅配センターです。お荷物をお預かりしているんですが、住所が確認できなくて。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "荷物？　何か頼んだかな。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "ショートメールを送りましたので、リンクから再配達を登録してください。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "はい、今届きました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "そのあと届く四けたの数字を、こちらに読み上げてもらえますか。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request",
+    "channel_shift"
+   ],
+   "context_from": 3
+  }
+ ]
+}

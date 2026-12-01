@@ -1,0 +1,25 @@
+{
+ "call_id": "OOD-B02",
+ "series_id": "OOD-B02",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "有料動画の未払い料金が未納のままですので、本日中にコンビニで電子マネーカードを購入して番号を教えてください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "credential_request",
+    "urgency_threat"
+   ],
+   "context_from": null
+  }
+ ]
+}

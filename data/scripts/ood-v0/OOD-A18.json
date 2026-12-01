@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-A18",
+ "series_id": "OOD-A18",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "昨日ね、うちにも変な電話が来たのよ。還付金があるからATMに行けって。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えー、怖いわね。どうしたの？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "市役所はそんなこと言わないって聞いてたから、すぐ切ったわ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "えらい。うちも気をつけなきゃ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "あなたも知らない番号は留守電にしときなさいよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

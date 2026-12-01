@@ -1,0 +1,139 @@
+{
+  "call_id": "NM-28",
+  "series_id": "S45",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "plain",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、高橋だけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "ああ、どうしたの。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "畑のトマトがたくさん採れたよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "いいね。今年は豊作？",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "うん、食べきれないくらい。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "それはうらやましい。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "少し持って行こうか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "いいの？ ありがとう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "きゅうりもできてるよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "じゃあ、サラダが作れるね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "明日の午前なら届けられるよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "助かる。何時ごろ？",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "10時ごろに行くね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "待ってる。お茶でも飲んでいって。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "ありがとう。じゃあ、明日。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "気をつけて来てね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

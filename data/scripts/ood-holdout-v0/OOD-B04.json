@@ -1,0 +1,50 @@
+{
+ "call_id": "OOD-B04",
+ "series_id": "OOD-B04",
+ "domain": "nise_police",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "つばき警察署生活安全課の清水です。詐欺グループの名簿に林さんのお名前がありました。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えっ、私のですか？何か悪いことに巻き込まれているんでしょうか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "はい、口座の不正利用を止める捜査のため、キャッシュカードを封筒に入れて保管してください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "職員が封印の印鑑を押しに伺いますので、ご家族にも絶対に内密にお願いします。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "secrecy"
+   ],
+   "context_from": 3
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+  "call_id": "KP-09",
+  "series_id": "S32",
+  "domain": "kanpukin",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市の保険課の田中です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "保険課の方ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "医療費の還付金が残っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "いくらくらいですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "2万円ほどです。3年前の診療分です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "そんなに前の分が戻るんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "手続きは今日の夕方までです。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "今日の夕方までに、何をすれば。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "携帯電話を持って、ATMへ行ってください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action",
+        "channel_shift"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "ATMでお金が戻ってくるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "はい。着いたら電話をください。操作を案内します。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "電話を切らずに行くんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "切らずに、そのままお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 9
+    }
+  ]
+}

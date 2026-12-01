@@ -1,0 +1,123 @@
+{
+  "call_id": "NM-14",
+  "series_id": "S37",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "plain",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、町内会の佐藤です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "ああ、お世話になります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "来週の日曜に、町内会の集まりがあります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "何時からでしたっけ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "10時から、集会所です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "何か持ち物はありますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "特にありません。飲み物はこちらで用意します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "議題は何ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "防災の話と、秋の行事の相談です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "わかりました。出席します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "出欠を今週中に知らせてもらえると助かります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "じゃあ、出席でお願いします。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "ありがとうございます。よろしくお願いします。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "こちらこそ。日曜に伺います。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

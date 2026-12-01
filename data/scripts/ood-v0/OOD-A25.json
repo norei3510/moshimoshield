@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-A25",
+ "series_id": "OOD-A25",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "電気屋の小林です。テレビの修理の件でお電話しました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はい、どうでしたか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "部品の交換で直りそうです。見積もりは八千円ほどです。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "じゃあお願いします。いつごろになりますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "木曜の午前中に伺います。お代はそのときで結構です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

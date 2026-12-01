@@ -1,0 +1,47 @@
+{
+ "call_id": "OOD-A06",
+ "series_id": "OOD-A06",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "年金事務所の加藤です。手続きに漏れがあって、追加の支給が出ています。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、そうなんですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "受け取り口座の確認のため、通帳の番号と、カードの暗証番号を教えていただけますか。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "暗証番号まで要るんですか？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "call_id": "OOD-A03",
+ "series_id": "OOD-A03",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "介護保険の払い戻しがあるので、キャッシュカードと携帯を持って、近くの銀行の機械まで行ってもらえますか。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": null
+  }
+ ]
+}

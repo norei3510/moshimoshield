@@ -1,0 +1,10 @@
+{
+  "asr": {
+    "repo_id": "openai/whisper-small",
+    "license": "apache-2.0"
+  },
+  "classifier": {
+    "repo_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "license": "mit"
+  }
+}

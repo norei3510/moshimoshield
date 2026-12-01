@@ -1,0 +1,168 @@
+{
+  "call_id": "KS-01",
+  "series_id": "S03",
+  "domain": "kakuu_seikyu",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、中央料金センターの田中です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "料金センター？ 何の料金でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "そちらの回線で、有料サイトの未納料金が発生しています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "有料サイトなんて使ってないですけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "登録情報が残っているんです。今日で期限が切れます。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "今日って、もう夕方ですよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "本日中に払わないと、裁判になります。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "裁判なんですか、急に。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "今なら電子マネーで支払えます。コンビニで買ってください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 7
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "コンビニで？ いくら分ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "3万円分です。番号が書いてあるので、読み上げてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request",
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "番号を電話で伝えるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "はい、確認できればすぐ終わります。他の人には言わないでください。",
+      "label": "evidence",
+      "reasons": [
+        "secrecy"
+      ],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "妻にも言わないほうがいいですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "そうしてください。あと、番号は今すぐ読み上げてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "ちょっと、番号はさすがに……。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "時間がありません。早くしてください。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 7
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "すみません、一回切ります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

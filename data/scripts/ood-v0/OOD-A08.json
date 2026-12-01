@@ -1,0 +1,103 @@
+{
+ "call_id": "OOD-A08",
+ "series_id": "OOD-A08",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "long",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、あおば市役所の保険課です。中村さんでいらっしゃいますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はい、そうです。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "去年の高額療養費で、払い過ぎの分がありまして。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ああ、入院したときのですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "そうです。お手紙はお送りしたんですが、届いてますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "どうだったかしら。見てないかもしれません。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "caller",
+   "text": "期限が今月末で、過ぎると受け取れなくなってしまうんです。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 8,
+   "speaker": "callee",
+   "text": "それは困るわね。どうしたらいいの。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 9,
+   "speaker": "caller",
+   "text": "今からでも手続きできます。スマホはお持ちですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 10,
+   "speaker": "callee",
+   "text": "ありますけど、あまり使えなくて。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 11,
+   "speaker": "caller",
+   "text": "大丈夫です。こちらで言うアプリを入れて、画面を見せながら進めましょう。",
+   "label": "evidence",
+   "reasons": [
+    "channel_shift"
+   ],
+   "context_from": 7
+  }
+ ]
+}

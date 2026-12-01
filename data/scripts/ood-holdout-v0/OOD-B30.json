@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B30",
+ "series_id": "OOD-B30",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あの今スーパーにいるんだけど今日の夕飯何がいいかな",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えーっと寒いから鍋がいいな野菜と豚肉買ってきてくれる",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "わかったえーじゃあ白菜とネギと豆腐もカゴに入れておくよ",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ありがとうあとポン酢も切れそうだから一本お願い",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

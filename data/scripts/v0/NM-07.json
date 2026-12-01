@@ -1,0 +1,115 @@
+{
+  "call_id": "NM-07",
+  "series_id": "S10",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "hard_negative",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、中央カード会社の再発行担当の鈴木です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "カード会社からですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "お客様のカードの再発行の件でご連絡しました。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "再発行って、何かあったんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "先日、カードの利用停止のご連絡を差し上げたと思います。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "ああ、偽造の疑いの話ですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "はい。新しいカードは書留でお送りします。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "手続きは郵送だけでいいんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "はい。窓口でも受け付けています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "カード番号は聞かれないんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "こちらから番号をお聞きすることはありません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "安心しました。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "ご不明な点は、カードの裏の番号へおかけください。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

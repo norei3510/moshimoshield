@@ -1,0 +1,115 @@
+{
+  "call_id": "NM-19",
+  "series_id": "S14",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "hard_negative",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり簡易裁判所の書記官の佐藤です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "裁判所からですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "先日お送りした書類が届いたか、確認のお電話です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "どんな書類でしたか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "白い封筒で、表に裁判所の名前が入っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "ああ、それらしいのが届いています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "開封はまだですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "まだです。何が書いてあるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "手続きの日程が書いてあります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "お金の話はないんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "金銭をお預かりすることはありません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "では、ゆっくり読みます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "ご不明な点は、窓口へお問い合わせください。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

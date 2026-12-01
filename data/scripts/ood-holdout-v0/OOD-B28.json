@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-B28",
+ "series_id": "OOD-B28",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "こんにちは、お隣の林です。今、回覧板を郵便受けに入れさせていただきました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、わざわざありがとうございます。今日も随分と冷え込みますね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "本当にそうですね。週末はつばき町でも初霜が降りるかもしれないそうですよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "庭の鉢植えを玄関の中に入れておかないといけませんね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "そうですね、お互いに風邪をひかないよう気をつけましょう。それでは失礼します。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

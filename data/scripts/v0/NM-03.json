@@ -1,0 +1,147 @@
+{
+  "call_id": "NM-03",
+  "series_id": "S05",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "hard_negative",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市役所の保険課です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい、何でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "医療費の還付の書類を送ったのですが、届いていますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "ええと、まだ見ていません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "封筒に「還付金のお知らせ」と書いてあります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "それらしいのが、机の上にあります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "中に口座番号を書く用紙が入っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "口座を書いて送り返すんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "はい。切手は要りません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "ATMに行く必要はないんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "いいえ、ATMは使いません。書類だけで手続きできます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "ああ、よかった。面倒かと思って。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "わからないところがあれば、この番号へ聞いてください。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "期限はありますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "来月末までです。急いでいただく必要はありません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "じゃあ、ゆっくり書きます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "お手数をおかけします。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

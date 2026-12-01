@@ -1,0 +1,119 @@
+{
+  "call_id": "NP-03",
+  "series_id": "S10",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり警察署の生活安全課の鈴木です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "警察署？ 何のご用ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "鈴木と申します。カードの件で確認のお電話です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "カード、ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "お宅のカードが偽造されて、遠くの店で使われた疑いが出ています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "えっ、そんな。身に覚えがありません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "今は使用を止めていますので、ご安心ください。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "止まっているなら、大丈夫なんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "ただ、カード自体を確認する必要がありまして。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "確認って、どうするんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "担当の署員がこれからお宅へ伺います。カードを預かります。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "家に来るんですか。カードを渡すのは……。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "偽造防止のためです。封筒に入れてお渡しください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 11
+    }
+  ]
+}

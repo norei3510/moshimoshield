@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-B16",
+ "series_id": "OOD-B16",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり銀行つばき支店の木村でございます。定期預金の満期のご案内でお電話いたしました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "ああ、来月で満期でしたね。何か手続きが必要ですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "はい、継続か解約かのお手続きが必要ですので、ご都合の良い日に通帳と届出印をお持ちになり窓口へお越しください。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "わかりました。電話で口座番号とかを伝える必要はないんですね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "はい、お電話で番号をお聞きすることは一切ございません。平日の三時までに店頭へお越しくださいませ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

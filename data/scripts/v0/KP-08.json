@@ -1,0 +1,163 @@
+{
+  "call_id": "KP-08",
+  "series_id": "S31",
+  "domain": "kanpukin",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市の給付金担当の鈴木です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "給付金の担当の方ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "はい。世帯向けの給付金の申請がまだです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "申請の書類は届いていませんけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "こちらで確認したところ、未提出になっています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "いくらもらえるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "10万円です。申請は今週が期限です。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "今週中に申請しないといけないんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "はい。口座番号を確認させてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "口座番号を電話で伝えるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "振込先の確認のためです。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "それだけで終わるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "あと、暗証番号も必要になります。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "暗証番号まで聞くんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "給付金の受け取りには必要なものです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "それはおかしいと思います。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "今すぐお願いします。期限が今日までなんです。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 7
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "自分で市役所に確認します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

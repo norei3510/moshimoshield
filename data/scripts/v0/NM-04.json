@@ -1,0 +1,147 @@
+{
+  "call_id": "NM-04",
+  "series_id": "S07",
+  "domain": "normal",
+  "call_kind": "normal",
+  "difficulty": "hard_negative",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、お父さん？ 俺だけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "ああ、どうした。声が少し違うな。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "ちょっと風邪気味で。来月の学費のことで相談があって。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "学費？ 振り込んだんじゃなかったのか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "後期の請求がまだ残ってて、20万円ほど足りないんだ。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "20万か。急な話だな。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "うん、バイトが減っちゃって。貸してもらえないかな。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "念のため、いったん切って、お前の番号にかけ直すぞ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "うん、そうして。いつもの番号でいいから。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "番号は前に聞いたのでいいな。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "変わってないよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "請求書も見せてくれ。大学の紙があるだろう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "写真を撮って、お母さんに送っておくよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "学費なら大学の口座に直接払うよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "それで助かる。急がないから、確認してからでいいよ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "わかった。じゃあ、かけ直すから。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "うん、待ってる。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

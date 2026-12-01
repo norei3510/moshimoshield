@@ -1,0 +1,90 @@
+{
+ "call_id": "OOD-B07",
+ "series_id": "OOD-B07",
+ "domain": "nise_police",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "long",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、つばき警察署の捜査二課、木村と申します。お時間よろしいでしょうか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "caller",
+   "text": "犯人グループから押収した携帯電話にあなたの情報があり、安全確保のため別の口座へ資金を移してください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 3,
+   "speaker": "callee",
+   "text": "はあ、警察の方ですか。でも急にお金を移せと言われても、ちょっと信じられないですね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "お疑いになるのも無理はありません。最近はこのつばき町でも空き巣や詐欺が増えていますからね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "callee",
+   "text": "ええ、近所でもよく注意しようって話していますよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "caller",
+   "text": "そうですよね。お一人暮らしだと何かとご不安でしょうし、体調などはお変わりないですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "callee",
+   "text": "ええ、まあ元気にはしていますけど。それで、どうして私の名前が出たんですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 8,
+   "speaker": "caller",
+   "text": "主犯格の男が名簿を持っていたんです。捜査上の秘密ですので、銀行員にも理由を言わず手続きしてください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "secrecy"
+   ],
+   "context_from": 2
+  },
+  {
+   "turn": 9,
+   "speaker": "callee",
+   "text": "うーん、やっぱり一度つばき警察署にかけ直して確認してみます。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

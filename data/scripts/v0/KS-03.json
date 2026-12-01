@@ -1,0 +1,122 @@
+{
+  "call_id": "KS-03",
+  "series_id": "S18",
+  "domain": "kakuu_seikyu",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、中央料金センターの山田です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "料金センター？ 何の料金ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "お客様の回線に、未納の通信料金があります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "先月払ったと思うんですが。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "こちらには未納の記録が残っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "金額はいくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "2万4千円です。本日で支払期限が切れます。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "今日までなんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "このままですと、法的手続きに移ります。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "法的手続きって、裁判ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "担当の法律事務所へ電話してください。番号をお伝えします。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "事務所に電話すればいいんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "○○-○○○○です。振込の案内をしてもらってください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift",
+        "money_action"
+      ],
+      "context_from": 11
+    }
+  ]
+}

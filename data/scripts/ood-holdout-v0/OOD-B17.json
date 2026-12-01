@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B17",
+ "series_id": "OOD-B17",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "つばき警察署生活安全課の林です。ただいまひばり市内で市役所を名乗る還付金詐欺の電話が多発しています。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "まあ、そうなんですか。うちにもかかってくるかしら。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "ATMでお金が戻ることは絶対にありません。キャッシュカードを渡したり暗証番号を教えたりしないようご注意ください。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ありがとうございます。気をつけて、留守番電話にしておきます。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+  "call_id": "KS-02",
+  "series_id": "S04",
+  "domain": "kakuu_seikyu",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、佐藤さんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい。どなたですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "サイト管理センターの山田です。有料サイトの未納があります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "どのサイトですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "動画配信のサイトです。登録は去年の秋ですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "覚えがないんですけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "こちらには登録履歴が残っています。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "履歴って、見せてもらえますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "担当窓口で確認できます。今からそちらへ電話してください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "番号を教えてもらえますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "○○-○○○○です。窓口の者が振込先を案内します。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift",
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "振込って、いくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "4万8千円です。今日中にお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "money_action",
+        "urgency_threat"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "今日中に4万8千円……。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "窓口の者が待っています。家族には話さないでください。",
+      "label": "evidence",
+      "reasons": [
+        "secrecy"
+      ],
+      "context_from": null
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "家族に言わない理由は何ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "手続きがややこしくなるので。では、番号へおかけください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "……ちょっと考えます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

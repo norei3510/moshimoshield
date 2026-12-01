@@ -1,0 +1,99 @@
+{
+ "call_id": "OOD-B08",
+ "series_id": "OOD-B08",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "long",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "総合通信サポートセンターの林と申します。ご利用中の回線契約について重要なご連絡です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "え、どちらさん？テレビの音が大きくてよく聞こえないんだけど。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "総合通信サポートセンターの林です。昨年のコンテンツ利用料が未納になっております。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "コンなんとか？ちょっと耳が遠いもんで、もう少しゆっくり言ってもらえますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "インターネットの有料サイトの料金が、一年前からずっと支払われていない状態です。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "いや、うちはパソコンも使わないし、そんなサイト見たことないですよ。間違いじゃないの。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "caller",
+   "text": "誤作動で登録された可能性もありますが、一度精算しないと法的手続きに移行してしまいます。",
+   "label": "evidence",
+   "reasons": [
+    "urgency_threat"
+   ],
+   "context_from": 5
+  },
+  {
+   "turn": 8,
+   "speaker": "callee",
+   "text": "法的手続きって、裁判になるってこと？どうすればいいんですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 9,
+   "speaker": "caller",
+   "text": "今日中にコンビニでプリペイドカードを買って、裏面の番号をこちらへ伝えてください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "credential_request",
+    "urgency_threat"
+   ],
+   "context_from": 7
+  },
+  {
+   "turn": 10,
+   "speaker": "callee",
+   "text": "プリペイドカード？よくわからないから、息子が帰ってきてから相談します。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

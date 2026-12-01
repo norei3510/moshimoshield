@@ -1,0 +1,59 @@
+{
+ "call_id": "OOD-A09",
+ "series_id": "OOD-A09",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ばあちゃん、俺だけど。風邪ひいちゃって、声が変でさ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、大丈夫なの。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "それがさ、会社の小切手をなくしちゃって、きょう中に二百万いるんだ。用意できないかな。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "urgency_threat"
+   ],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "二百万なんて、そんな急に。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "上司の加藤さんが家まで取りに行くから。母さんには言わないでほしいんだ。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "secrecy"
+   ],
+   "context_from": 3
+  }
+ ]
+}

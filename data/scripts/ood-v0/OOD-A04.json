@@ -1,0 +1,47 @@
+{
+ "call_id": "OOD-A04",
+ "series_id": "OOD-A04",
+ "domain": "nise_police",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "さくら警察署、生活安全課の中村と申します。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はい、警察の方が何か。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "捕まえた男が、お宅様のカードを持っておりまして。被害の確認で、暗証番号を伺えますか。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "え、カードはここにあると思うんですけど……",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

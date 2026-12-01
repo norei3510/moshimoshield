@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-B18",
+ "series_id": "OOD-B18",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、清水さん？今ね、ちょっと変な電話がかかってきて驚いちゃったの。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えっ、どうしたの？何か変なこと言われたの？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "警察を名乗る人が『あなたの口座が犯罪に使われているから今すぐお金を移してください』って言うのよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "うわあ、それ完全に特殊詐欺じゃない！まさか信じなかったわよね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "もちろんすぐ電話を切ったわよ。清水さんのところにも来るかもしれないから気をつけてね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

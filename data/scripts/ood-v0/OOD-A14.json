@@ -1,0 +1,61 @@
+{
+ "call_id": "OOD-A14",
+ "series_id": "OOD-A14",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "いつもご利用ありがとうございます。銀行の窓口係の小林です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はい。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "キャッシュカードの更新時期になりましたので、新しいカードを書留でお送りします。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "暗証番号は変わるんですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "いえ、そのままです。お電話で番号を伺うことはありませんので、ご安心ください。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "わかりました、届くのを待ってます。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

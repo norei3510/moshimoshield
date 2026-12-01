@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-A20",
+ "series_id": "OOD-A20",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "孫の誕生日に電子マネーのカードを贈りたいから、今度一緒にコンビニで選んでくれる？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

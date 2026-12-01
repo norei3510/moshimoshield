@@ -1,0 +1,146 @@
+{
+  "call_id": "KP-06",
+  "series_id": "S29",
+  "domain": "kanpukin",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市の年金課の山田です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "年金課から、何でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "年金の追加給付の手続きが残っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "追加で給付があるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "はい。5万円ほどが未払いになっています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "知りませんでした。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "手続きの期限が今月末です。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "今月末までに、何をすればいいですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "担当の番号へかけ直していただく必要があります。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "今の電話ではだめなんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "給付の専用窓口でないと手続きできません。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "番号を教えてください。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "○○-○○○○です。年金の担当と伝えてください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "そこで何を聞かれますか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "口座の確認がありますので、通帳を用意してください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift",
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "わかりました。かけ直してみます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

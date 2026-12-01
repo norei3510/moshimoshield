@@ -1,0 +1,158 @@
+{
+  "call_id": "NP-07",
+  "series_id": "S14",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり簡易裁判所の書記官の佐藤です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "裁判所？ 何でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "お客様あてに、出頭のご案内を送っています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "出頭？ 身に覚えがありません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "少額訴訟の被告として、書類が届いているはずです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "そんな書類、見ていません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "このままだと、出頭しないことになります。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "出頭しないと、どうなるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "罰則の対象になります。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "罰則って、逮捕されるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "出頭を避ける方法があります。保証金をお預けください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "保証金、いくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "5万円です。電子マネーで払えます。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "電子マネーで払うんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "コンビニで買って、番号を教えてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request",
+        "money_action"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "番号を伝えれば、出頭しなくていいんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "はい。今日の5時までに手続きしてください。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 13
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "call_id": "KS-04",
+  "series_id": "S19",
+  "domain": "kakuu_seikyu",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、中央配送センターの佐藤です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "配送センター？ 何でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "お客様あての荷物が、長い間保管されています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "荷物？ 最近は頼んでいませんが。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "去年の秋に届いた荷物です。受け取りが済んでいません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "そんな荷物、記憶にないです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "保管料が発生しています。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "保管料って、いくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "1万円です。お支払いがないと、荷物は処分されます。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 7
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "処分されるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "支払いにはカードが使えます。カード番号を教えてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "カード番号を電話で伝えるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "はい。有効期限と裏の3桁もお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "それはちょっと。家族に相談します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

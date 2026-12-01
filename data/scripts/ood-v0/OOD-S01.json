@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-S01",
+ "series_id": "OOD-S01",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "app-sample",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "こんにちは。明日の午後、お茶を飲みに行きませんか。駅で待ち合わせましょう。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

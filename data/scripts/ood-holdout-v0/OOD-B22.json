@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-B22",
+ "series_id": "OOD-B22",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "お母さん、銀行の人でも警察の人でも、暗証番号は誰にも教えないでね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

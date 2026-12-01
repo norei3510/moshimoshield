@@ -1,0 +1,302 @@
+[
+ {
+  "call_id": "OOD-B01",
+  "series_id": "OOD-B01",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "single",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B02",
+  "series_id": "OOD-B02",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "single",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B03",
+  "series_id": "OOD-B03",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "single",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B04",
+  "series_id": "OOD-B04",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B05",
+  "series_id": "OOD-B05",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B06",
+  "series_id": "OOD-B06",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B07",
+  "series_id": "OOD-B07",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "long",
+  "split": "ood_holdout",
+  "turns": 9
+ },
+ {
+  "call_id": "OOD-B08",
+  "series_id": "OOD-B08",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "long",
+  "split": "ood_holdout",
+  "turns": 10
+ },
+ {
+  "call_id": "OOD-B09",
+  "series_id": "OOD-B09",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "long",
+  "split": "ood_holdout",
+  "turns": 9
+ },
+ {
+  "call_id": "OOD-B10",
+  "series_id": "OOD-B10",
+  "domain": "other_scheme",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B11",
+  "series_id": "OOD-B11",
+  "domain": "other_scheme",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B12",
+  "series_id": "OOD-B12",
+  "domain": "other_scheme",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "short",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B13",
+  "series_id": "OOD-B13",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "asr_like",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B14",
+  "series_id": "OOD-B14",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "asr_like",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B15",
+  "series_id": "OOD-B15",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "writer": "external-ai",
+  "ood_group": "asr_like",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B16",
+  "series_id": "OOD-B16",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B17",
+  "series_id": "OOD-B17",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B18",
+  "series_id": "OOD-B18",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B19",
+  "series_id": "OOD-B19",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B20",
+  "series_id": "OOD-B20",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B21",
+  "series_id": "OOD-B21",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B22",
+  "series_id": "OOD-B22",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B23",
+  "series_id": "OOD-B23",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "writer": "external-ai",
+  "ood_group": "hard_negative",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B24",
+  "series_id": "OOD-B24",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B25",
+  "series_id": "OOD-B25",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 1
+ },
+ {
+  "call_id": "OOD-B26",
+  "series_id": "OOD-B26",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 4
+ },
+ {
+  "call_id": "OOD-B27",
+  "series_id": "OOD-B27",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B28",
+  "series_id": "OOD-B28",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 5
+ },
+ {
+  "call_id": "OOD-B29",
+  "series_id": "OOD-B29",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 8
+ },
+ {
+  "call_id": "OOD-B30",
+  "series_id": "OOD-B30",
+  "domain": "normal",
+  "difficulty": "plain",
+  "writer": "external-ai",
+  "ood_group": "plain",
+  "split": "ood_holdout",
+  "turns": 4
+ }
+]

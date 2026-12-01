@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B20",
+ "series_id": "OOD-B20",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり市役所税務課の森と申します。住民税の還付に関するお知らせの書類を先週郵送いたしました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、そうでしたか。まだ郵便受けを見ていなかったかもしれません。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "お手元に届いておりましたら、内容をご確認のうえ同封の返信用封筒でご返送をお願いいたします。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "わかりました。確認して書類で返送しますね。わざわざありがとうございます。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

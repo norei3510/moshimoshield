@@ -1,0 +1,50 @@
+{
+ "call_id": "OOD-B05",
+ "series_id": "OOD-B05",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "民事訴訟管理センターの森と申します。本日中に連絡がない場合、裁判所から差し押さえの手続きに入ります。",
+   "label": "evidence",
+   "reasons": [
+    "urgency_threat"
+   ],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "差し押さえって、何のことですか？身に覚えがないんですが。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "未納料金の件で訴訟が提起されています。取り下げの相談は、至急○○番の窓口へ電話してください。",
+   "label": "evidence",
+   "reasons": [
+    "channel_shift",
+    "urgency_threat"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "わかりました、メモを取りますのでもう一度その番号をお願いします。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

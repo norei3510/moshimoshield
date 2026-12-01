@@ -1,0 +1,147 @@
+{
+  "call_id": "NP-06",
+  "series_id": "S13",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり警察署の生活安全課の山田です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい、どうされましたか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "お宅の口座から、不審な引き出しが確認されました。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "えっ、いくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "今のところ3回、合わせて40万円ほどです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "そんな、全然気づきませんでした。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "暗証番号を変えれば、それ以上は引き出されません。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "変えるって、自分でできるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "こちらで手続きします。今の番号を教えてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "暗証番号を電話で言うんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "変更のためです。4桁をゆっくりお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "ちょっと、それは怖いです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "番号を教えていただけないと、止められません。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "本当に警察の方ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "そうです。今すぐお願いします。時間がありません。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "一度切って、自分で署に確認します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

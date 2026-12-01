@@ -1,0 +1,56 @@
+{
+ "call_id": "OOD-A05",
+ "series_id": "OOD-A05",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あおば法律事務所の渡辺です。通販の利用料の件でお電話しました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "通販？　何も買ってないですよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "先方は明日、裁判所に書類を出すと言っています。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "そんな、困ります。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "止めたいなら、これから言う番号へすぐに電話してください。○○の○○です。",
+   "label": "evidence",
+   "reasons": [
+    "channel_shift",
+    "urgency_threat"
+   ],
+   "context_from": 3
+  }
+ ]
+}

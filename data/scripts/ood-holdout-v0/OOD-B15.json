@@ -1,0 +1,49 @@
+{
+ "call_id": "OOD-B15",
+ "series_id": "OOD-B15",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "asr_like",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "えーひばり市役所の森です医療費の換付金が戻ります",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あの手続きはどうすればいいんですか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "えー近くのATMで操作できますので携帯を持って行ってください",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "あの本人確認のために安証番号も後で聞きますので準備してください",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": 1
+  }
+ ]
+}

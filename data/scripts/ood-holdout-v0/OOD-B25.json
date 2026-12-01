@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-B25",
+ "series_id": "OOD-B25",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "明日は朝から雨が降るみたいだから、洗濯物は部屋干しにしたほうがよさそうだね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

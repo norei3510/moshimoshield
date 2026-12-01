@@ -1,0 +1,55 @@
+{
+ "call_id": "OOD-A12",
+ "series_id": "OOD-A12",
+ "domain": "nise_police",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "asr_like",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "えーさくら警察署の者なんですけど あの伊藤さんで間違いないですか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はいそうですが",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "実はですね伊藤さんの講座が詐欺のグループに使われてまして",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "えっうちのですか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "確認のためにですね一旦安全なコーザの方に移してもらえますか あの今から言うところに",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 3
+  }
+ ]
+}

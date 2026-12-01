@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-A15",
+ "series_id": "OOD-A15",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "さくら町駅前交番の渡辺です。お財布の落とし物が届いていまして。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "ああ、昨日なくしたんです。よかった。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "受け取りには本人確認が要りますので、保険証か免許証を持って交番まで来てください。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "きょうの午後でも大丈夫ですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "はい、いつでも大丈夫です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

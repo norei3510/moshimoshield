@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-A22",
+ "series_id": "OOD-A22",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、囲碁クラブの伊藤です。来週の例会、場所が変わりまして。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、どこになったの？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "公民館の二階の和室です。時間はいつもどおり一時から。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "わかりました。お茶菓子持っていきますね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

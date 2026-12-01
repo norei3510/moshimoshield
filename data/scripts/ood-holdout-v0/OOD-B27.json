@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-B27",
+ "series_id": "OOD-B27",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、おじいちゃん？今度の休みにそっちへ遊びに行ってもいい？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "おお、大歓迎だよ。何か食べたいものはあるかい。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "おばあちゃんの作ってくれるカレーライスが食べたいな。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "よし、じゃあ材料を買って待っているよ。気をつけておいで。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "うん、日曜日の昼前に着くように行くね。楽しみにしてるよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

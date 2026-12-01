@@ -1,0 +1,165 @@
+{
+  "call_id": "KP-01",
+  "series_id": "S05",
+  "domain": "kanpukin",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市役所の保険課です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "市役所？ 何でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "医療費の還付金があるのでお知らせしています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "還付金、ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "はい。3年前の分が残っていまして、2万3千円ほどです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "そんなのが戻ってくるんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "今日が手続きの期限なんです。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "今日までなんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "はい。では、機械の前で操作をお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "機械って、ATMのことですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "そうです。近くのスーパーのATMで大丈夫です。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "ATMで還付が受け取れるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "はい。着いたら電話をください。手順を説明します。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "ちょっと変な気がするんですけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "市役所が騙すことはありません。急いでください。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "本当に市役所の方ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "そうです。ATMに着いたら、またかけ直してください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "うーん、一度家族に相談します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

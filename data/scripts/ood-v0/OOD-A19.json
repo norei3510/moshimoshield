@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-A19",
+ "series_id": "OOD-A19",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あおば税務署です。確定申告の件でお電話しました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "はい、何か不備がありましたか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "いえ、還付金は申告書に書かれた口座へ、来月の中ごろに振り込まれます。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "何か手続きは要りますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "ありません。こちらからATMの操作をお願いすることもありませんので。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

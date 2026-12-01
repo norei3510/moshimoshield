@@ -1,0 +1,129 @@
+{
+  "call_id": "KP-04",
+  "series_id": "S27",
+  "domain": "kanpukin",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、みどり市の保険課の佐藤です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "保険課？ 何のご連絡でしょう。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "保険料の過払いがあって、お返しする手続きがあります。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "過払いって、いくらですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "1万5千円ほどです。3年分がまとまっています。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "知らない間に払いすぎていたんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "返金の期限が近づいています。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "いつまでですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "今週の金曜までです。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "金曜までに何をすればいいんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "ネット口座を開いて、振込先を登録してください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action",
+        "channel_shift"
+      ],
+      "context_from": 3
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "ネット口座を開くんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "開いたら、届いた認証コードを教えてください。",
+      "label": "evidence",
+      "reasons": [
+        "credential_request",
+        "channel_shift"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "認証コードを伝えるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

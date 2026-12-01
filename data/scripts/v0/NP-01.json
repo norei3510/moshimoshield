@@ -1,0 +1,166 @@
+{
+  "call_id": "NP-01",
+  "series_id": "S01",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、お忙しいところすみません。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい、どちらさまですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "みどり警察署の生活安全課の田中と申します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "警察署？ 何かありましたか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "実はお宅の口座が、詐欺の受け取りに使われた疑いがあるんです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "えっ、うちの口座が？",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "はい。今は凍結されそうになっていて。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "凍結って、勝手にそんなことになるんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "調べが入る前に、安全な口座へ移していただければ大丈夫です。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "移すって、どこにですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "みどり警察署の指定口座がありますので、そちらへ振り込んでください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "警察が口座を指定するんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "はい、被害者保護のための口座です。今日中にお願いします。",
+      "label": "evidence",
+      "reasons": [
+        "money_action",
+        "urgency_threat"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "今日中って、そんな急に。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "ATMならすぐできますから。着いたらまた電話ください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "ちょっと待ってください。家族に相談してもいいですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "ご家族には話さないでください。捜査の関係で。",
+      "label": "evidence",
+      "reasons": [
+        "secrecy"
+      ],
+      "context_from": null
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "……少し考えます。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

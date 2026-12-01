@@ -1,0 +1,23 @@
+{
+ "call_id": "OOD-B03",
+ "series_id": "OOD-B03",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり市役所の林です。医療費の還付金がありますので、キャッシュカードを持って近くのATMへ行ってください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": null
+  }
+ ]
+}

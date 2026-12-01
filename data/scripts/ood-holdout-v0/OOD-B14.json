@@ -1,0 +1,50 @@
+{
+ "call_id": "OOD-B14",
+ "series_id": "OOD-B14",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "asr_like",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あの通信管理センターの清水ですサイトの利用料金が美濃になっています",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えーっと何の料金ですか身に覚えがないんですが",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "えー本日中に支払わないと最後の通知になり財産を差し押さえます",
+   "label": "evidence",
+   "reasons": [
+    "urgency_threat"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "あのコンビニで電子マネーカードを買って番号を電話で教えてください",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "credential_request"
+   ],
+   "context_from": 1
+  }
+ ]
+}

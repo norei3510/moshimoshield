@@ -1,0 +1,93 @@
+{
+ "call_id": "OOD-A23",
+ "series_id": "OOD-A23",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、渡辺です。うちのポチ、ようやく元気になったのよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "よかったじゃない。何日か食べなかったんでしょう？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "そうなの。動物病院で点滴してもらって、きのうから散歩もできてる。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "年だものね。もう十二歳だっけ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "十三よ。でも先生が、心臓はしっかりしてるって。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "それなら安心ね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "caller",
+   "text": "散歩の時間を朝に変えたの。夕方はまだ暑いから。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 8,
+   "speaker": "callee",
+   "text": "うちの子も朝のほうが機嫌がいいわ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 9,
+   "speaker": "caller",
+   "text": "今度、川沿いの道を一緒に歩かない？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 10,
+   "speaker": "callee",
+   "text": "いいわね。土曜の朝はどう？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

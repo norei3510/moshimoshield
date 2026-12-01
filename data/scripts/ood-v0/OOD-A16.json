@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-A16",
+ "series_id": "OOD-A16",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "母さん、来月の温泉旅行の代金、俺がまとめてカードで払っとくよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "悪いわね。私の分はいくら？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "三万二千円。急がないから、今度会ったときでいいよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "じゃあお正月に渡すわね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

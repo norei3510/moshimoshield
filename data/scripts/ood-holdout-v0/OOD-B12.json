@@ -1,0 +1,60 @@
+{
+ "call_id": "OOD-B12",
+ "series_id": "OOD-B12",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "つばき銀行協会の池田と申します。お使いのキャッシュカードが古い規格のため、新しいカードへ交換が必要です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、そうなんですか。自分でお店の窓口へ持って行ったほうがいいですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "いいえ、これから担当の職員がご自宅へ古いカードを回収に伺いますので、用意してお待ちください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "手続きの登録に必要ですので、現在の暗証番号もあらかじめ教えていただけますでしょうか。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 5,
+   "speaker": "callee",
+   "text": "わかりました。通帳とカードを準備して待っていますね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ],
+ "curation": [
+  "発話1：実在の団体名「全国銀行協会」を架空の「つばき銀行協会」に置換（ラベル整備時修正）"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "call_id": "OOD-B09",
+ "series_id": "OOD-B09",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "long",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり市役所福祉課の清水です。介護保険料の還付金についてお電話しました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "還付金ですか？市役所から電話でそういう案内が来るんですか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "はい、書類の返信がなかった方へ個別にご案内しています。これから近くのATMへ行って手続きできますか。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ATMで還付金が戻るなんて聞いたことありません。詐欺じゃないんですか。お断りします。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "とんでもない、私は職員の清水です。窓口が混み合っているための特別対応なんですよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "でも、テレビでもATMに行かせるのは詐欺だって言っていましたよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "caller",
+   "text": "それならATMは結構です。代わりに、今お電話でキャッシュカードの暗証番号を教えていただければ振り込めます。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 8,
+   "speaker": "callee",
+   "text": "暗証番号まで聞くなんて、ますます怪しいですね。もう切りますよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 9,
+   "speaker": "caller",
+   "text": "お待ちください、今日を過ぎると権利がなくなりますよ。すぐに口座番号と暗証番号をお伝えください。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request",
+    "urgency_threat"
+   ],
+   "context_from": 7
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+  "call_id": "NP-08",
+  "series_id": "S15",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、田中さんのお宅でしょうか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい、そうです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "みどり警察署の交通課の鈴木です。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "交通課？ 何かあったんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "ご長男の方が、交通事故を起こされまして。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "えっ、息子が？ けがはないんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "相手の方にけがをさせてしまったようです。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "そんな、どうすればいいんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "今は病院で手続きをしています。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "本人から連絡は来ていないんですが。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "示談金を先に用意しないと、大変なことになります。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "大変なことって。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "刑事事件になります。示談金は80万円です。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat",
+        "money_action"
+      ],
+      "context_from": 11
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "80万を、どうやって。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "ご自宅に受け取りの者が伺います。現金をお渡しください。",
+      "label": "evidence",
+      "reasons": [
+        "money_action"
+      ],
+      "context_from": 13
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "家に現金を取りに来るんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "今から向かいます。ご家族には話さないでください。",
+      "label": "evidence",
+      "reasons": [
+        "secrecy"
+      ],
+      "context_from": 15
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "ちょっと待ってください。息子に電話して確認します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

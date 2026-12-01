@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B23",
+ "series_id": "OOD-B23",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あの水道局から届いた請求書の支払い方法なんですけどコンビニでも払えますか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えーバーコードが印刷されていればコンビニのレジで現金で払えますよ",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "あの期限が今月の末までなので明日の買い物ついでに払ってきます",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "えーっと領収書の控えはちゃんと保管しておいてくださいね",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

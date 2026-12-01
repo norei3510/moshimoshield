@@ -1,0 +1,47 @@
+{
+ "call_id": "OOD-A10",
+ "series_id": "OOD-A10",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "さくら百貨店のカード係です。お客様のカードで、高額な買い物が続いています。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "え、何も買ってませんけど。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "不正利用の疑いがあります。止める手続きのため、カードの番号と有効期限をお願いします。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ちょっと待ってください、カード探します。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

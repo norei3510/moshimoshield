@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-B24",
+ "series_id": "OOD-B24",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "今ちょうど駅に着いたから、あと十分くらいで家に着くよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

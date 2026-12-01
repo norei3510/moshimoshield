@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-A26",
+ "series_id": "OOD-A26",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "えーもしもし あの口座振替の書類がまだ届いてないみたいで",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あはい申し訳ございません お名前を伺ってもよろしいですか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "中村です あの郵送でもう一回送ってもらえますか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "かしこまりました 一週間ほどでお届けします",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

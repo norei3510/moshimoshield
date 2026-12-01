@@ -1,0 +1,55 @@
+{
+ "call_id": "OOD-B06",
+ "series_id": "OOD-B06",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり市役所保険年金課の池田です。昨年お支払いいただいた保険料の過払い分が戻ることになりました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あら、そうなんですか。通知のハガキはまだ見ていませんでしたが。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "手続きの期限が今日までとなっておりまして、お電話口で振込先の確認をさせていただいています。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "お使いの銀行名と、通帳に書いてある口座番号を教えていただけますか。",
+   "label": "evidence",
+   "reasons": [
+    "credential_request"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 5,
+   "speaker": "callee",
+   "text": "はい、えっと、ひばり銀行の普通預金で、口座番号は○○です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

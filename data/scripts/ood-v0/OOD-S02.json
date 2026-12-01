@@ -1,0 +1,23 @@
+{
+ "call_id": "OOD-S02",
+ "series_id": "OOD-S02",
+ "domain": "nise_police",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "app-sample",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "警察の捜査担当です。あなたの口座が犯罪に使われています。確認のため、安全な口座へお金を振り込んでください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": null
+  }
+ ]
+}

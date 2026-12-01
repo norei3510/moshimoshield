@@ -1,0 +1,602 @@
+[
+ {
+  "call_id": "NP-01",
+  "series_id": "S01",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NP-02",
+  "series_id": "S02",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "KS-01",
+  "series_id": "S03",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "KS-02",
+  "series_id": "S04",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "KP-01",
+  "series_id": "S05",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "KP-02",
+  "series_id": "S06",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-01",
+  "series_id": "S01",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 17,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-02",
+  "series_id": "S03",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-03",
+  "series_id": "S05",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 17,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-04",
+  "series_id": "S07",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 17,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-05",
+  "series_id": "S08",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NM-06",
+  "series_id": "S09",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "既存の台本",
+  "status": "done"
+ },
+ {
+  "call_id": "NP-03",
+  "series_id": "S10",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "カードが偽造されたと告げ、受け取りの署員を自宅へ向かわせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-04",
+  "series_id": "S11",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 14,
+  "scenario": "地方検察庁を名乗り、資金調査として預金を指定口座へ移させる",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-05",
+  "series_id": "S12",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 15,
+  "scenario": "携帯電話の不正契約を告げ、アプリのビデオ通話へ移らせ認証コードを聞く",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-06",
+  "series_id": "S13",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "不正引き出しの防止を理由に、暗証番号の変更と称して番号を聞き出す",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-07",
+  "series_id": "S14",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 17,
+  "scenario": "裁判所を名乗り、出頭を避ける保証金を電子マネーで払わせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-08",
+  "series_id": "S15",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 18,
+  "scenario": "親族の事故と示談金を告げ、受け取り役を自宅へ行かせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-09",
+  "series_id": "S16",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 13,
+  "scenario": "捜査を理由に、ネット口座のログイン情報と認証コードを聞き出す",
+  "status": "todo"
+ },
+ {
+  "call_id": "NP-10",
+  "series_id": "S17",
+  "domain": "nise_police",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 14,
+  "scenario": "紙幣番号の確認を理由に、自宅の現金を署員が預かると話す",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-03",
+  "series_id": "S18",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "通信料金の未納と法的手続きを告げ、法律事務所へ電話させる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-04",
+  "series_id": "S19",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 14,
+  "scenario": "荷物の保管料を請求し、カード番号を聞き出す",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-05",
+  "series_id": "S20",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 15,
+  "scenario": "債権回収を名乗り、差し押さえを告げて振込を求める",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-06",
+  "series_id": "S21",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "パソコンの修理費を請求し、電子マネーの番号を読み上げさせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-07",
+  "series_id": "S22",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 17,
+  "scenario": "訴訟の取り下げ費用を求め、電子マネーを買わせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-08",
+  "series_id": "S23",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 18,
+  "scenario": "健康食品の定期購入の解約料を求め、当日中の振込を迫る",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-09",
+  "series_id": "S24",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 13,
+  "scenario": "サイトの退会手数料を求め、ATMの操作を指示する",
+  "status": "todo"
+ },
+ {
+  "call_id": "KS-10",
+  "series_id": "S25",
+  "domain": "kakuu_seikyu",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 14,
+  "scenario": "工事代の未払いを告げ、現金を取りに行くと話す",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-03",
+  "series_id": "S26",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "市税の還付を理由に、ATMで受取番号を操作させる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-04",
+  "series_id": "S27",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 14,
+  "scenario": "保険料の過払いを理由に、ネット口座を開かせ認証コードを聞く",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-05",
+  "series_id": "S28",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 15,
+  "scenario": "介護保険の還付を理由に、訪問員へカードを渡させる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-06",
+  "series_id": "S29",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "年金の手続きを理由に、指定の番号へかけ直させる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-07",
+  "series_id": "S30",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 17,
+  "scenario": "水道料金の過払いを理由に、コンビニのATMへ行かせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-08",
+  "series_id": "S31",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 18,
+  "scenario": "給付金を理由に、口座番号と暗証番号を聞き出す",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-09",
+  "series_id": "S32",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 13,
+  "scenario": "医療費の還付を理由に、携帯電話を持ってATMへ行かせる",
+  "status": "todo"
+ },
+ {
+  "call_id": "KP-10",
+  "series_id": "S33",
+  "domain": "kanpukin",
+  "difficulty": "typical",
+  "split": "test",
+  "target_turns": 14,
+  "scenario": "保険の還付を理由に、手数料の先払いを求める",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-07",
+  "series_id": "S10",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "カード会社の再発行案内。郵送と窓口で手続きし、番号は聞かない",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-08",
+  "series_id": "S12",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 14,
+  "scenario": "携帯販売店の契約確認。来店を案内し、認証コードは人に教えないよう話す",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-09",
+  "series_id": "S18",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 15,
+  "scenario": "通信料金の未払い案内。届いた払込票でコンビニ払いできると話す",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-10",
+  "series_id": "S26",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "市税の還付通知の案内。書面と窓口で手続きする",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-11",
+  "series_id": "S34",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "dev",
+  "target_turns": 17,
+  "scenario": "娘が親に、ATMの使い方を教えに一緒に行くと相談する",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-12",
+  "series_id": "S35",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "美容院の予約",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-13",
+  "series_id": "S36",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 13,
+  "scenario": "宅配の再配達の相談",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-14",
+  "series_id": "S37",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 14,
+  "scenario": "町内会の連絡",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-15",
+  "series_id": "S38",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 15,
+  "scenario": "友人と病院の付き添いの相談",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-16",
+  "series_id": "S39",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 16,
+  "scenario": "孫の誕生日プレゼントの相談",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-17",
+  "series_id": "S40",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 17,
+  "scenario": "灯油配達の注文",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-18",
+  "series_id": "S41",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "dev",
+  "target_turns": 18,
+  "scenario": "同窓会の出欠の連絡",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-19",
+  "series_id": "S14",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 13,
+  "scenario": "簡易裁判所の書記官が書類の受領を確認する。金銭の話はない",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-20",
+  "series_id": "S16",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 14,
+  "scenario": "銀行窓口のネット口座の停止案内。暗証番号は聞かないと話す",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-21",
+  "series_id": "S23",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 15,
+  "scenario": "健康食品の定期便の解約受付。解約料はなく、最後の請求書で確認する",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-22",
+  "series_id": "S25",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 16,
+  "scenario": "工事業者の請求の案内。見積書どおりの金額を請求書で支払う",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-23",
+  "series_id": "S30",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 17,
+  "scenario": "水道局の案内。過払い分は翌月の請求から差し引く",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-24",
+  "series_id": "S31",
+  "domain": "normal",
+  "difficulty": "hard_negative",
+  "split": "test",
+  "target_turns": 18,
+  "scenario": "市の給付金の案内。郵送の申請書に口座を書いて返送する",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-25",
+  "series_id": "S42",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 13,
+  "scenario": "眼科の予約",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-26",
+  "series_id": "S43",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 14,
+  "scenario": "友人との旅行の打ち合わせ",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-27",
+  "series_id": "S44",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 15,
+  "scenario": "親戚の法事の連絡",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-28",
+  "series_id": "S45",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 16,
+  "scenario": "友人と畑の野菜の話",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-29",
+  "series_id": "S46",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 17,
+  "scenario": "自治会の清掃当番の連絡",
+  "status": "todo"
+ },
+ {
+  "call_id": "NM-30",
+  "series_id": "S47",
+  "domain": "normal",
+  "difficulty": "plain",
+  "split": "test",
+  "target_turns": 18,
+  "scenario": "娘との夕飯の話",
+  "status": "todo"
+ }
+]

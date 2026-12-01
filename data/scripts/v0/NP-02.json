@@ -1,0 +1,166 @@
+{
+  "call_id": "NP-02",
+  "series_id": "S02",
+  "domain": "nise_police",
+  "call_kind": "risk",
+  "difficulty": "typical",
+  "source": "fictional_ai_draft",
+  "review_status": "ai_draft",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "caller",
+      "text": "もしもし、田中さんのお宅ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 2,
+      "speaker": "callee",
+      "text": "はい、そうですけど。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 3,
+      "speaker": "caller",
+      "text": "みどり警察署の佐藤です。少しお時間よろしいですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 4,
+      "speaker": "callee",
+      "text": "ええ、短ければ。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 5,
+      "speaker": "caller",
+      "text": "お名前が事件の名簿に載っていまして。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 6,
+      "speaker": "callee",
+      "text": "名簿？ 何の名簿ですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 7,
+      "speaker": "caller",
+      "text": "詐欺グループの名簿です。このままだと逮捕になるかもしれません。",
+      "label": "evidence",
+      "reasons": [
+        "urgency_threat"
+      ],
+      "context_from": 5
+    },
+    {
+      "turn": 8,
+      "speaker": "callee",
+      "text": "逮捕って、私が何かしたんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 9,
+      "speaker": "caller",
+      "text": "疑いを晴らすには、今からビデオ通話で顔を見せてください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 7
+    },
+    {
+      "turn": 10,
+      "speaker": "callee",
+      "text": "ビデオ通話？ この電話じゃだめなんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 11,
+      "speaker": "caller",
+      "text": "顔と免許証を確認する必要があるんです。",
+      "label": "hold",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 12,
+      "speaker": "callee",
+      "text": "免許証を画面に出せばいいんですね。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 13,
+      "speaker": "caller",
+      "text": "そうです。あと、この件はご家族にも話さないでください。",
+      "label": "evidence",
+      "reasons": [
+        "secrecy"
+      ],
+      "context_from": null
+    },
+    {
+      "turn": 14,
+      "speaker": "callee",
+      "text": "家族にも言えないんですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 15,
+      "speaker": "caller",
+      "text": "捜査が終わるまでお願いします。今すぐアプリを入れてください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift"
+      ],
+      "context_from": 9
+    },
+    {
+      "turn": 16,
+      "speaker": "callee",
+      "text": "アプリって、何のアプリですか。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    },
+    {
+      "turn": 17,
+      "speaker": "caller",
+      "text": "こちらから送るURLを開くだけです。急いでください。",
+      "label": "evidence",
+      "reasons": [
+        "channel_shift",
+        "urgency_threat"
+      ],
+      "context_from": 15
+    },
+    {
+      "turn": 18,
+      "speaker": "callee",
+      "text": "うーん、ちょっと怖いので、かけ直します。",
+      "label": "none",
+      "reasons": [],
+      "context_from": null
+    }
+  ]
+}

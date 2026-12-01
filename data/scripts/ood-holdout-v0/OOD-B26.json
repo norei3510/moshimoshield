@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B26",
+ "series_id": "OOD-B26",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "ひばり総合病院の受付、池田でございます。いかがなさいましたか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "木村と申します。来週火曜日の内科の予約を、木曜日に変更したいのですが。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "木曜日ですね。午前十時半でしたら空きがございますが、いかがいたしましょうか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "はい、その時間でお願いします。診察券の番号は○○です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

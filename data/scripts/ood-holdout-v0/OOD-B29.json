@@ -1,0 +1,77 @@
+{
+ "call_id": "OOD-B29",
+ "series_id": "OOD-B29",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、森さん？お久しぶり、清水です。お元気にしていましたか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "まあ、清水さん！お久しぶりね。先月ちょっと腰を痛めたけど、もうすっかり良くなったわ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "それはよかった。無理しないでね。そういえば、先月ご夫婦で温泉旅行に行かれたんですって？",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ええ、紅葉がすごく綺麗でね、美味しいものもたくさん食べてリフレッシュできたのよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "いいわねえ。うちは主人がまだ仕事で忙しくて、なかなか遠くまでは行けなくて。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "お孫さんも大きくなったでしょう。もう小学校に上がったのかしら。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 7,
+   "speaker": "caller",
+   "text": "そうなの、毎日元気に通っているわ。今度お茶でも飲みながら写真を見せるわね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 8,
+   "speaker": "callee",
+   "text": "ぜひぜひ、楽しみにしてるわ。来週あたり都合のいい日をまた連絡するわね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

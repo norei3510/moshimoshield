@@ -1,0 +1,47 @@
+{
+ "call_id": "OOD-A13",
+ "series_id": "OOD-A13",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "asr_like",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "市役所のほけん年金課ですけども えー医療費のカンプ金がありまして",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "あそうなんですか",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "でですね近くのATMで手続きできますので 携帯持ってすぐ行ってもらえますか",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "はいわかりました",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

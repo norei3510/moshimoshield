@@ -1,0 +1,48 @@
+{
+ "call_id": "OOD-B11",
+ "series_id": "OOD-B11",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "つばき証券サポートの森と申します。来月新規上場する医療関連会社の未公開株枠が特別に空きました。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "未公開株ですか。私にはちょっと難しい話はわからないんですが。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "上場すれば確実に三倍になります。本日中に手付金として五十万円をこちらの口座へお振り込みください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "urgency_threat"
+   ],
+   "context_from": 1
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "確実に上がるなら少し考えてみようかしら。振込先を教えてもらえますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

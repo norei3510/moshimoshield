@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-A24",
+ "series_id": "OOD-A24",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "えーもしもし あの来週の水曜って空いてる",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "水曜なら空いてるけど何",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "公民館で書道の体験があって えー一緒に行かないかなと思って",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "いいね行く行く",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

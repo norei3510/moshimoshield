@@ -1,0 +1,45 @@
+{
+ "call_id": "OOD-B21",
+ "series_id": "OOD-B21",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "お父さん、今度の土曜日に電気代の振込とかATMの操作を一緒にやりに行こうか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "おお、悪いな。画面のボタンが増えてよくわからなくなっていたんだよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "十時頃に車で迎えに行くから、振込先のメモとキャッシュカードを持って出てきてね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "わかった、土曜日の十時だな。よろしく頼むよ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

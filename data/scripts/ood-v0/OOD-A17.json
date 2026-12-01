@@ -1,0 +1,61 @@
+{
+ "call_id": "OOD-A17",
+ "series_id": "OOD-A17",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "すみません、通帳をなくしてしまって、止めてもらいたいんですが。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "かしこまりました。ご本人様確認のため、お名前と生年月日をお願いします。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "加藤和子、昭和二十八年の五月三日です。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "ありがとうございます。口座番号はおわかりになりますか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "ちょっと覚えてないです。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 6,
+   "speaker": "callee",
+   "text": "でしたら、お名前で一時停止しておきます。再発行は窓口でお手続きください。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

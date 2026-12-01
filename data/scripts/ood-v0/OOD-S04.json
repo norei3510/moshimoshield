@@ -1,0 +1,24 @@
+{
+ "call_id": "OOD-S04",
+ "series_id": "OOD-S04",
+ "domain": "kanpukin",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "app-sample",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "市役所です。医療費の還付金があります。今すぐATMへ行って、電話の指示どおりに操作してください。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "urgency_threat"
+   ],
+   "context_from": null
+  }
+ ]
+}

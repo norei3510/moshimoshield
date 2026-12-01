@@ -1,0 +1,53 @@
+{
+ "call_id": "OOD-B19",
+ "series_id": "OOD-B19",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "hard_negative",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "hard_negative",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "もしもし、お母さん？明日って年金の振込日だったよね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "そうよ、偶数月の十五日だから明日だわね。何か用事があったかしら。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "お昼過ぎにそっちへ行くから、一緒にひばり銀行のATMに行って通帳の記帳と引き出しをしようか。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "callee",
+   "text": "助かるわ。一人だと後ろに人が並んでいると焦っちゃうのよね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 5,
+   "speaker": "caller",
+   "text": "じゃあ一時頃に迎えに行くから、通帳とカードを用意して待っててね。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}

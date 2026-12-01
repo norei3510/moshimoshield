@@ -1,0 +1,58 @@
+{
+ "call_id": "OOD-B10",
+ "series_id": "OOD-B10",
+ "domain": "other_scheme",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "external-ai",
+ "ood_group": "short",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "あ、俺だけど、母さん？風邪ひいて声が変わっちゃってさ、今ちょっと大変なことになったんだ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 2,
+   "speaker": "callee",
+   "text": "えっ、どうしたの？喉が痛いの？仕事中に電話してきて何かあったの。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 3,
+   "speaker": "caller",
+   "text": "会社の重要な契約書と現金が入ったカバンを駅に置き忘れて、今日中に補填しないとクビになるんだよ。",
+   "label": "hold",
+   "reasons": [],
+   "context_from": null
+  },
+  {
+   "turn": 4,
+   "speaker": "caller",
+   "text": "悪いんだけど、家にある現金をかき集めて用意してくれないか。上司の代理の人が取りに行くから。",
+   "label": "evidence",
+   "reasons": [
+    "money_action"
+   ],
+   "context_from": 3
+  },
+  {
+   "turn": 5,
+   "speaker": "callee",
+   "text": "ええっ、いくら必要なの？ちょっと待って、お父さんにも相談しないと。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ],
+ "curation": [
+  "発話3：evidence(urgency_threat)→hold。失職の圧力は逮捕・裁判・差し押さえに当たらないため（ラベル整備時修正）"
+ ]
+}

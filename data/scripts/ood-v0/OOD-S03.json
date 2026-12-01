@@ -1,0 +1,24 @@
+{
+ "call_id": "OOD-S03",
+ "series_id": "OOD-S03",
+ "domain": "kakuu_seikyu",
+ "call_kind": "risk",
+ "difficulty": "typical",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "app-sample",
+ "ood_group": "single",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "利用料金が未納です。今日中に電子マネーで支払わなければ裁判になります。",
+   "label": "evidence",
+   "reasons": [
+    "money_action",
+    "urgency_threat"
+   ],
+   "context_from": null
+  }
+ ]
+}

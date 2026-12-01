@@ -1,0 +1,15 @@
+# Shared Python 3.11 research stack. Install torch/torchaudio separately.
+# Transformers 4.x matches the published BERT/Whisper fine-tuning recipes.
+transformers==4.57.6
+accelerate==1.12.0
+peft==0.18.1
+datasets==4.5.0
+evaluate==0.4.6
+jiwer>=4.0,<5
+scikit-learn>=1.7,<2
+soundfile>=0.13,<0.14
+sounddevice>=0.5,<0.6
+librosa>=0.11,<0.12
+fugashi>=1.5,<2
+unidic-lite==1.0.8
+sentencepiece>=0.2,<0.3

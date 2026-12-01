@@ -1,0 +1,21 @@
+{
+ "call_id": "OOD-A21",
+ "series_id": "OOD-A21",
+ "domain": "normal",
+ "call_kind": "normal",
+ "difficulty": "plain",
+ "source": "fictional_ood_draft",
+ "review_status": "ai_draft",
+ "writer": "ai-writer-a",
+ "ood_group": "plain",
+ "turns": [
+  {
+   "turn": 1,
+   "speaker": "caller",
+   "text": "図書館で借りた本、きょうが返す日だったの忘れてたわ。",
+   "label": "none",
+   "reasons": [],
+   "context_from": null
+  }
+ ]
+}
