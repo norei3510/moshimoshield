@@ -1,10 +1,51 @@
 {
   "asr": {
+    "kind": "hf_snapshot",
     "repo_id": "openai/whisper-small",
-    "license": "apache-2.0"
+    "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+    "license": "apache-2.0",
+    "dest": "models/asr",
+    "default": true
+  },
+  "llm": {
+    "kind": "hf_file",
+    "repo_id": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+    "license": "apache-2.0",
+    "dest": "models/llm/Qwen3.5-4B-Q4_K_M.gguf",
+    "default": true
+  },
+  "llama_vulkan": {
+    "kind": "github_release_zip",
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b12498",
+    "asset": "llama-b12498-bin-win-vulkan-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12498/llama-b12498-bin-win-vulkan-x64.zip",
+    "license": "mit",
+    "dest": "models/llama.cpp/b12498-vulkan",
+    "verify_file": "llama-server.exe",
+    "platform": "win-x64",
+    "default": true
+  },
+  "llama_cpu": {
+    "kind": "github_release_zip",
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b12498",
+    "asset": "llama-b12498-bin-win-cpu-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12498/llama-b12498-bin-win-cpu-x64.zip",
+    "license": "mit",
+    "dest": "models/llama.cpp/b12498-cpu",
+    "verify_file": "llama-server.exe",
+    "platform": "win-x64",
+    "default": true
   },
   "classifier": {
+    "kind": "hf_snapshot",
     "repo_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
-    "license": "mit"
+    "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "license": "mit",
+    "dest": "models/classifier",
+    "default": false
   }
 }

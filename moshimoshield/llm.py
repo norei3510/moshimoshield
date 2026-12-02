@@ -211,12 +211,14 @@ class LocalLLMServer:
             if not self.model_path.is_file():
                 raise FileNotFoundError(
                     f"ローカルLLMモデルが見つかりません: {self.model_path}"
+                    "（tools/download_models.py を実行してください）"
                 )
             candidates = [binary for binary in self.server_binaries if binary.is_file()]
             if not candidates:
                 searched = ", ".join(str(p) for p in self.server_binaries)
                 raise FileNotFoundError(
-                    f"llama-server実行ファイルが見つかりません（確認先: {searched}）"
+                    f"llama-server実行ファイルが見つかりません（確認先: {searched}。"
+                    "tools/download_models.py を実行してください）"
                 )
 
             creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)

@@ -60,11 +60,69 @@ tools/            # 台本検査、ASR 合成評価、LLM/NLI/BERT スコアリ�
 tests/            # 単体テスト群
 ```
 
-> **リポジトリに含まれないもの**：巨大モデル重み（`openai/whisper-small` 約 967 MB、`Qwen3.5-4B-Q4_K_M.gguf` 約 2.74 GB、`llama-server` バイナリ、比較用追加学習 BERT 重み）およびデモ実演動画はリポジトリには含めていません。
+> **リポジトリに含まれないもの**：巨大モデル重み（`openai/whisper-small` 約 971 MB、`Qwen3.5-4B-Q4_K_M.gguf` 約 2.74 GB、`llama-server` バイナリ、比較用追加学習 BERT 重み）およびデモ実演動画はリポジトリには含めていません。
 
 ---
 
-## テストと実行（参考）
+## ローカルで試す手順（Windows 64bit）
+
+リポジトリには巨大ファイルを含めていませんが、事前取得スクリプトで公開配布元のモデルと推論バイナリを一括取得（SHA-256 検証付き）してすぐ試せます。取得後は外部通信なしでローカル PC 内だけで動作します。
+
+### 動作環境・容量の目安
+
+- **OS / Python**：Windows 10 / 11（64bit）、Python 3.11（`py -3.11` が利用できること）
+- **メモリ**：8 GB 以上推奨（アプリ＋Vulkan 版 `llama-server` 同時稼働の実測ピーク約 3.43 GB）
+- **ディスク空き容量**：**6〜7 GB 以上推奨**（既定構成すべてを揃えた場合の合計使用量は **約 5.5 GB**）
+
+| 項目 | ダウンロード目安 | 展開後ディスク使用量 |
+|---|---:|---:|
+| リポジトリ本体 (`git clone`) | 約 0.6 MB | 約 0.6 MB |
+| Python 3.11 仮想環境・依存一式 (`.venv`) | —（pip 経由で取得） | 約 1.61 GB |
+| 音声認識 `openai/whisper-small` (`models/asr`) | 約 971 MB | 約 971 MB |
+| 既定 LLM `Qwen3.5-4B-Q4_K_M.gguf` (`models/llm`) | 約 2.74 GB | 約 2.74 GB |
+| 推論バイナリ `llama.cpp b12498`（Vulkan + CPU 版） | 約 64 MB（zip） | 約 174 MB（Vulkan 約 108 MB + CPU 約 66 MB） |
+| **既定構成 合計** | **モデル類 約 3.78 GB**（＋pip 依存） | **約 5.5 GB**（作業用一時領域込みで 6〜7 GB 推奨） |
+| （任意）比較用 NLI (`--with-nli`, `models/classifier`) | +約 578 MB | +約 578 MB（全部入り合計 約 6.1 GB） |
+
+### セットアップから起動まで
+
+1. リポジトリを取得する：
+
+```powershell
+git clone https://github.com/norei3510/moshimoshield.git
+cd moshimoshield
+```
+
+2. Python 3.11 仮想環境（`.venv`）と依存パッケージを準備する：
+
+```powershell
+.\tools\setup_pc.ps1
+# PowerShell の実行ポリシーでスクリプト実行が止まる場合：
+powershell -ExecutionPolicy Bypass -File .\tools\setup_pc.ps1
+```
+
+3. 既定構成のモデル・推論バイナリを一括取得する（SHA-256 検証付き）：
+
+```powershell
+.\.venv\Scripts\python.exe tools/download_models.py
+```
+
+   - 配置済みファイルの整合性検証のみ行う場合：`.\.venv\Scripts\python.exe tools/download_models.py --check`
+   - 比較用の NLI モデル（`MoritzLaurer/mDeBERTa-v3-base-mnli-xnli`、約 578 MB）も取得する場合：`.\.venv\Scripts\python.exe tools/download_models.py --with-nli`
+
+4. PC 試作アプリを起動する：
+
+```powershell
+.\.venv\Scripts\python.exe -m moshimoshield.app
+# または
+./start.ps1
+```
+
+   起動後は画面内の「架空サンプル」やテキスト入力ですぐ動作を確認でき、マイク入力・音声ファイル（WAV/FLAC/OGG）からの文字起こし判定も試せます。
+
+---
+
+## テストと確認（参考）
 
 ### 単体テスト（モデルファイル未配置でも実行可能）
 
@@ -79,15 +137,7 @@ python tools/check_ood.py --input data/scripts/ood-v0 --manifest data/scripts/ma
 python tools/check_ood.py --input data/scripts/ood-holdout-v0 --manifest data/scripts/manifest-ood-holdout-v0.json
 ```
 
-### PC 試作アプリの起動（モデル配置済み環境）
-
-```powershell
-.\.venv\Scripts\python.exe -m moshimoshield.app
-# または PowerShell スクリプト
-./start.ps1
-```
-
-モデル事前取得スクリプト（`tools/download_models.py`）は `config/models.json` に定義された音声認識モデル（`openai/whisper-small`）等をローカルに取得します。既定のローカル LLM を動かす場合は、`models/llm/Qwen3.5-4B-Q4_K_M.gguf` と `models/llama.cpp/b12498-vulkan/llama-server.exe`（または `b12498-cpu/llama-server.exe`）を別途配置する必要があります。
+`tools/download_models.py` は [config/models.json](config/models.json) に定義された `asr`（`models/asr`）、`llm`（`models/llm/Qwen3.5-4B-Q4_K_M.gguf`）、`llama_vulkan` / `llama_cpu`（`models/llama.cpp/b12498-vulkan`・`b12498-cpu`）を取得し、[config/models.lock.json](config/models.lock.json) の SHA-256 で検証します（Windows 64bit 以外の環境では Windows 用 `llama.cpp` バイナリのみスキップします）。
 
 ---
 
