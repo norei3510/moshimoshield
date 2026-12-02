@@ -59,9 +59,6 @@ docs/
 tools/            # 台本検査、ASR 合成評価、LLM/NLI/BERT スコアリング・評価スクリプト
 tests/            # 単体テスト群
 ```
-
-> **リポジトリに含まれないもの**：巨大モデル重み（`openai/whisper-small` 約 971 MB、`Qwen3.5-4B-Q4_K_M.gguf` 約 2.74 GB、`llama-server` バイナリ、比較用追加学習 BERT 重み）およびデモ実演動画はリポジトリには含めていません。
-
 ---
 
 ## ローカルで試す手順（Windows 64bit）
@@ -73,16 +70,6 @@ tests/            # 単体テスト群
 - **OS / Python**：Windows 10 / 11（64bit）、Python 3.11（`py -3.11` が利用できること）
 - **メモリ**：8 GB 以上推奨（アプリ＋Vulkan 版 `llama-server` 同時稼働の実測ピーク約 3.43 GB）
 - **ディスク空き容量**：**6〜7 GB 以上推奨**（既定構成すべてを揃えた場合の合計使用量は **約 5.5 GB**）
-
-| 項目 | ダウンロード目安 | 展開後ディスク使用量 |
-|---|---:|---:|
-| リポジトリ本体 (`git clone`) | 約 0.6 MB | 約 0.6 MB |
-| Python 3.11 仮想環境・依存一式 (`.venv`) | —（pip 経由で取得） | 約 1.61 GB |
-| 音声認識 `openai/whisper-small` (`models/asr`) | 約 971 MB | 約 971 MB |
-| 既定 LLM `Qwen3.5-4B-Q4_K_M.gguf` (`models/llm`) | 約 2.74 GB | 約 2.74 GB |
-| 推論バイナリ `llama.cpp b12498`（Vulkan + CPU 版） | 約 64 MB（zip） | 約 174 MB（Vulkan 約 108 MB + CPU 約 66 MB） |
-| **既定構成 合計** | **モデル類 約 3.78 GB**（＋pip 依存） | **約 5.5 GB**（作業用一時領域込みで 6〜7 GB 推奨） |
-| （任意）比較用 NLI (`--with-nli`, `models/classifier`) | +約 578 MB | +約 578 MB（全部入り合計 約 6.1 GB） |
 
 ### セットアップから起動まで
 
@@ -122,27 +109,3 @@ powershell -ExecutionPolicy Bypass -File .\tools\setup_pc.ps1
 
 ---
 
-## テストと確認（参考）
-
-### 単体テスト（モデルファイル未配置でも実行可能）
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-台本データの整合性チェック：
-
-```powershell
-python tools/check_ood.py --input data/scripts/ood-v0 --manifest data/scripts/manifest-ood-v0.json
-python tools/check_ood.py --input data/scripts/ood-holdout-v0 --manifest data/scripts/manifest-ood-holdout-v0.json
-```
-
-`tools/download_models.py` は [config/models.json](config/models.json) に定義された `asr`（`models/asr`）、`llm`（`models/llm/Qwen3.5-4B-Q4_K_M.gguf`）、`llama_vulkan` / `llama_cpu`（`models/llama.cpp/b12498-vulkan`・`b12498-cpu`）を取得し、[config/models.lock.json](config/models.lock.json) の SHA-256 で検証します（Windows 64bit 以外の環境では Windows 用 `llama.cpp` バイナリのみスキップします）。
-
----
-
-## 現状の限界と今後の予定
-
-1. **実通話・人の声での未評価**：本リポジトリの定量評価はすべて架空台本および合成音声（広帯域・電話帯域模擬）を用いたものであり、実電話回線や高齢者・詐欺犯の実音声での評価は未実施です。
-2. **スコアの性質**：判定スコアは初回トークン対数確率比の未校正値であり、統計的な詐欺確率そのものではありません。また、警告が出ない場合でも安全を保証するものではありません。
-3. **今後の予定**：固定電話デモ機を用いた実音声の取り込みと評価、誤警告の多い体験談引用・家族間相談に対するプロンプト・判定設計の改善、および Raspberry Pi 等の組込み機器への軽量移植（LED・スピーカーによる警告含む）を進める予定です。
